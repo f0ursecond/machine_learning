@@ -1,0 +1,6 @@
+jupyterlab
+tensorflow
+numpy
+pandas
+matplotlib
+ipython
